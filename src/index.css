@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  /* ✅ Brand colors */
+  --color-primary: #ff6a00;
+  --color-primary-light: rgba(255, 106, 0, 0.15);
+  --color-primary-dark: #cc5500;
+
+  /* ✅ Accent colors */
+  --color-accent-blue: #3b82f6;
+  --color-accent-red: #ef4444;
+  --color-accent-yellow: #f59e0b;
+}
